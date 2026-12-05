@@ -1,0 +1,41 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS-generated files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# Environment/secrets
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs / temp files
+*.log
+*.tmp
+
+# Internal development/governance files (kept locally, not published)
+.claude/
+reports/
